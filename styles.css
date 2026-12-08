@@ -788,7 +788,6 @@ details p {
 /* Preserve the full champions portrait */
 .team-photo-card img[src$="picture4.jpg"] { height: auto !important; object-fit: contain !important; }
 
-
 /* Homepage hero: cropped court photograph and club logo */
 .hero-photo-shell { height: min(680px, 75vh); min-height: 440px; }
 .hero-visual { position:absolute; inset:0; width:100%; height:100%; min-height:0; object-fit:cover; object-position:center 65%; transform:none; }
@@ -797,19 +796,134 @@ details p {
 .hero-brand-art { display:block; width:min(84vw,900px); max-height:78%; height:auto; object-fit:contain; filter:drop-shadow(0 5px 18px rgba(0,0,0,.55)); }
 @media (max-width:700px) { .hero-photo-shell {height:480px;min-height:380px;} .hero-brand-art {width:94vw;max-height:75%;} }
 
-/* Champions photo: show the complete portrait, including both heads. */
-.team-photo-grid .team-photo-card img[src*="picture4.jpg"] {
-  display: block;
-  width: 100%;
-  height: auto !important;
-  aspect-ratio: auto !important;
-  object-fit: contain !important;
-  object-position: center center !important;
-  max-height: none !important;
-}
 
-/* Champions portrait: show heads through the full award paddle without cropping. */
-.team-photo-grid .team-photo-card img.champions-portrait {
-  display:block; width:100%; height:auto!important; max-height:none!important;
-  aspect-ratio:auto!important; object-fit:contain!important; object-position:center top!important;
-}
+
+    #team-photos {
+      scroll-margin-top: 100px;
+    }
+
+    .team-photo-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+      margin-top: 32px;
+    }
+
+    .team-photo-card {
+      margin: 0;
+    }
+
+    .team-photo-card img,
+    .team-photo-placeholder {
+      display: block;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      border-radius: 12px;
+    }
+
+    .team-photo-card img {
+      object-fit: cover;
+    }
+
+    .team-photo-placeholder {
+      display: grid;
+      place-items: center;
+      box-sizing: border-box;
+      padding: 24px;
+      background: #f1f4f7;
+      border: 2px dashed #b9c4cf;
+      color: #475569;
+      text-align: center;
+    }
+
+    .team-photo-card figcaption {
+      margin-top: 14px;
+    }
+
+    .team-photo-card h3 {
+      margin: 0 0 6px;
+    }
+
+    .team-photo-card p {
+      margin: 0;
+    }
+
+    .partnership-copy {
+      max-width: 760px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .partnership-copy .button {
+      display: inline-block;
+      margin-top: 12px;
+      max-width: 100%;
+      box-sizing: border-box;
+      white-space: normal;
+    }
+
+    @media (max-width: 700px) {
+      .team-photo-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    section[id] { scroll-margin-top: 90px; }
+    .practice-info { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:18px; margin:0 0 32px; }
+    .practice-panel { padding:25px; border:1px solid rgba(255,255,255,.23); border-radius:12px; background:rgba(255,255,255,.06); }
+    .practice-panel h3 { font-size:clamp(22px,2.6vw,30px); margin:8px 0 12px; }
+    .practice-panel p { margin:8px 0; }
+    .practice-panel .practice-rate { font-size:25px; font-weight:800; color:#fff; }
+    .practice-panel .text-link, .event .text-link { color:#fff; text-decoration:underline; text-underline-offset:3px; font-weight:700; }
+    .practice-panel .button { display:inline-block; margin:12px 0 0; max-width:100%; white-space:normal; }
+    .practice-panel .practice-day { font-weight:800; color:#fff; }
+    .leadership-grid, .partner-grid { display:grid; gap:18px; margin-top:30px; }
+    .leadership-grid { grid-template-columns:repeat(3,minmax(0,1fr)); }
+    .partner-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+    .leadership-card, .partner-card { background:#fff; color:var(--ink,#10263d); border:1px solid var(--line,#dbe6f1); border-radius:12px; overflow:hidden; }
+    .leadership-card { padding:28px 24px; border-top:4px solid var(--accent,#d92d2d); }
+    .role-label { display:block; font-size:11px; font-weight:800; letter-spacing:.1em; text-transform:uppercase; color:var(--blue-mid,#1d4f82); margin:0 0 12px; }
+    .leadership-card h3, .partner-card h3 { font-size:clamp(21px,2.5vw,29px); line-height:1.12; margin:0 0 10px; }
+    .leadership-card p, .partner-card p { color:#526473; margin:0; }
+    .partner-body { padding:24px; }
+    .partner-body a { display:inline-block; margin-top:14px; font-weight:700; text-decoration:underline; text-underline-offset:3px; }
+    .partner-art { height:170px; display:grid; place-items:center; background:#eaf2f9; color:#0a2d4d; text-align:center; padding:20px; position:relative; overflow:hidden; }
+    .partner-art img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+    .partner-art .partner-initials { font-size:clamp(38px,6vw,64px); font-weight:900; letter-spacing:.06em; line-height:1; }
+    .partner-art .partner-wordmark { display:block; font-size:12px; text-transform:uppercase; letter-spacing:.1em; margin-top:8px; font-weight:800; }
+    .partner-art.cpa-art { background:#e9f3ee; color:#195839; }
+    .partner-art.cpa-art img { object-fit:contain; padding:18px; background:white; }
+    .join-box .button { display:block; white-space:normal; }
+    .join-box .secondary-registration { margin-top:24px; padding-top:20px; border-top:1px solid rgba(255,255,255,.25); }
+    .join-box .secondary-registration a { color:#fff; font-weight:700; text-decoration:underline; text-underline-offset:3px; }
+    .join-box .step-label { color:#dce9f5; font-weight:800; font-size:11px; letter-spacing:.12em; margin:0 0 10px; text-transform:uppercase; }
+    @media(min-width:761px) { .nav-links { gap:clamp(10px,1.3vw,19px); font-size:12px; } }
+    @media(min-width:761px) and (max-width:1000px) { .nav {height:66px;} .menu-toggle {display:block;} .nav-links {display:none;position:absolute;left:0;right:0;top:66px;background:var(--navy,#0a2d4d);padding:20px;flex-direction:column;align-items:stretch;gap:0;} .nav-links.open{display:flex;} .nav-links a{padding:12px 5px;} }
+    @media(max-width:760px) { .practice-info,.leadership-grid,.partner-grid { grid-template-columns:1fr; } .practice-panel {padding:20px;} .footer-links {flex-wrap:wrap;} }
+  
+    /* Partner logos and streamlined navigation */
+    .partner-art, .partner-art.cpa-art { height:170px; box-sizing:border-box; padding:20px; background:#fff; border-bottom:1px solid #e5eaf0; }
+    .partner-art img, .partner-art.cpa-art img { position:static; width:100%; max-width:250px; height:130px; padding:0; object-fit:contain; background:transparent; }
+    .partner-art:not(.cpa-art) img { max-width:130px; }
+    .partner-art.cpa-art img { max-width:200px; }
+    .partner-art img[hidden], .partner-logo-fallback[hidden] { display:none !important; }
+    .partner-logo-fallback { font-size:20px; font-weight:800; }
+    @media(min-width:1001px) { .nav-links { gap:clamp(16px,2vw,28px); font-size:14px; } }
+
+
+
+/* Responsive team gallery options, scoped to this section only. */
+#team-photos .team-photo-grid { gap: 20px; align-items: stretch; }
+#team-photos .team-photo-card { display:flex; flex-direction:column; min-width:0; margin:0; overflow:hidden; border-radius:14px; background:#fff; box-shadow:0 6px 20px rgba(10,31,62,.10); }
+#team-photos .team-photo-card img { display:block; width:100%; height:auto; aspect-ratio:auto; border-radius:0; object-fit:cover; }
+#team-photos .team-photo-card figcaption { margin:0; padding:16px 19px 19px; flex:1; }
+#team-photos .team-photo-card h3 { font-size:clamp(17px,1.75vw,23px); line-height:1.2; }
+#team-photos .team-photo-card p { font-size:14px; line-height:1.5; color:var(--muted,#5a6d7c); }
+@media(max-width:650px){ #team-photos .team-photo-grid { display:flex!important; flex-direction:column; gap:18px; height:auto!important; max-width:none!important; } #team-photos .team-photo-card { display:flex!important; flex-direction:column!important; } #team-photos .team-photo-card img { width:100%!important; height:auto!important; max-height:none!important; object-fit:contain!important; } }
+
+#team-photos .team-photo-grid { grid-template-columns:minmax(0,1.333333fr) minmax(0,1.18052fr) minmax(0,.75fr); }
+#team-photos .team-photo-card img { flex:none; }
+@media(min-width:651px) and (max-width:850px){ #team-photos .team-photo-grid { gap:12px; } #team-photos .team-photo-card figcaption { padding:12px; } }
+
+
+/* Keep the message ticker within narrow mobile viewports. */
+@media(max-width:650px){ .ticker { flex-wrap:wrap; gap:8px 14px; text-align:center; } .ticker > div:nth-child(even) { display:none; } }

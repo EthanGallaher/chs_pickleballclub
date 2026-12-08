@@ -1,343 +1,327 @@
 
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Cleveland High School Pickleball Club — play, compete, and represent Cleveland.">
-  <title>Cleveland High School Pickleball</title>
-  <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Cleveland High School Pickleball Club — play, compete, and represent Cleveland." name="description"/>
+<title>Cleveland High School Pickleball</title>
 
-  <style>
-    #team-photos {
-      scroll-margin-top: 100px;
-    }
 
-    .team-photo-grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 24px;
-      margin-top: 32px;
-    }
-
-    .team-photo-card {
-      margin: 0;
-    }
-
-    .team-photo-card img,
-    .team-photo-placeholder {
-      display: block;
-      width: 100%;
-      aspect-ratio: 4 / 3;
-      border-radius: 12px;
-    }
-
-    .team-photo-card img {
-      object-fit: cover;
-    }
-
-    .team-photo-placeholder {
-      display: grid;
-      place-items: center;
-      box-sizing: border-box;
-      padding: 24px;
-      background: #f1f4f7;
-      border: 2px dashed #b9c4cf;
-      color: #475569;
-      text-align: center;
-    }
-
-    .team-photo-card figcaption {
-      margin-top: 14px;
-    }
-
-    .team-photo-card h3 {
-      margin: 0 0 6px;
-    }
-
-    .team-photo-card p {
-      margin: 0;
-    }
-
-    @media (max-width: 700px) {
-      .team-photo-grid {
-        grid-template-columns: 1fr;
-      }
-    }
-  </style>
-</head>
-
+<link href="styles.css" rel="stylesheet"/></head>
 <body>
-  <header class="site-header">
-    <nav class="nav container">
-      <a class="brand" href="#top" aria-label="Cleveland High School Pickleball home">
-        <img class="club-logo" src="CHS-pickleball-club.png" alt="CHS Pickleball Club logo">
-        <span class="brand-ball">●</span>
-        <span><strong>CLEVELAND</strong><small>HIGH SCHOOL PICKLEBALL</small></span>
-      </a>
-      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
-      <div class="nav-links">
-        <a href="#about">About</a>
-        <a href="#team-photos">Team Photos</a>
-        <a href="#schedule">Schedule</a>
-        <a href="#competition">Competition</a>
-        <a href="#sponsors">Sponsorship</a>
-        <a href="https://www.instagram.com/chs_pickleball_club/" target="_blank" rel="noopener">Instagram</a>
-        <a href="#contact">Contact</a>
-        <a href="#join" class="nav-cta">Join the Club</a>
-      </div>
-    </nav>
-  </header>
-
-  <main id="top">
-    <section class="hero">
-      <div class="hero-photo-shell">
-        <img class="hero-visual" src="images/hero-courts-cropped.jpg" alt="Students playing pickleball on outdoor courts">
-        <div class="hero-text"><img class="hero-brand-art" src="images/hero-club-logo.png" alt="CHS Pickleball Club"></div>
-      </div>
-    </section>
-
-    <section class="ticker" aria-label="Club message">
-      <div>STUDENT ATHLETES</div>
-      <div>•</div>
-      <div>COMPETITION</div>
-      <div>•</div>
-      <div>COMMUNITY</div>
-      <div>•</div>
-      <div>RAIDER PRIDE</div>
-    </section>
-
-    <section id="about" class="section">
-      <div class="container split">
-        <div>
-          <p class="eyebrow dark">ABOUT THE CLUB</p>
-          <h2>A new way to compete at Cleveland.</h2>
-        </div>
-        <div class="section-copy">
-          <p>Cleveland High School Pickleball is a developing school program for students who want to learn the game,
+<header class="site-header">
+<nav class="nav container">
+<a aria-label="Cleveland High School Pickleball home" class="brand" href="#top">
+<img alt="CHS Pickleball Club logo" class="club-logo" src="CHS-pickleball-club.png"/>
+<span class="brand-ball">●</span>
+<span><strong>CLEVELAND</strong><small>HIGH SCHOOL PICKLEBALL</small></span>
+</a>
+<button aria-expanded="false" aria-label="Open menu" class="menu-toggle">☰</button>
+<div class="nav-links">
+<a href="#about">About</a>
+<a href="#schedule">Schedule</a>
+<a href="#sponsors">Partnerships</a>
+<a href="#contact">Contact</a>
+<a class="nav-cta" href="#join">Join the Club</a>
+</div>
+</nav>
+</header>
+<main id="top">
+<section class="hero">
+<div class="hero-photo-shell">
+<img alt="Students playing pickleball on outdoor courts" class="hero-visual" src="images/hero-courts-cropped.jpg"/>
+<div class="hero-text"><img alt="CHS Pickleball Club" class="hero-brand-art" src="images/hero-club-logo.png"/></div>
+</div>
+</section>
+<section aria-label="Club message" class="ticker">
+<div>STUDENT ATHLETES</div>
+<div>•</div>
+<div>COMPETITION</div>
+<div>•</div>
+<div>COMMUNITY</div>
+<div>•</div>
+<div>RAIDER PRIDE</div>
+</section>
+<section class="section" id="about">
+<div class="container split">
+<div>
+<p class="eyebrow dark">ABOUT THE CLUB</p>
+<h2>A new way to compete at Cleveland.</h2>
+</div>
+<div class="section-copy">
+<p>Cleveland High School Pickleball is a developing school program for students who want to learn the game,
             improve their skills, make friends, and compete.</p>
-          <p>Our goal is to build a sustainable school pickleball program that can grow from practices and club play
+<p>Our goal is to build a sustainable school pickleball program that can grow from practices and club play
             into organized competition with other high schools.</p>
-        </div>
-      </div>
-      <div class="container cards">
-        <article class="card">
-          <span class="card-number">01</span>
-          <h3>Learn</h3>
-          <p>Build the fundamentals, understand strategy, and become a smarter player.</p>
-        </article>
-        <article class="card">
-          <span class="card-number">02</span>
-          <h3>Play</h3>
-          <p>Get on the court, play with other students, and improve through competition.</p>
-        </article>
-        <article class="card">
-          <span class="card-number">03</span>
-          <h3>Compete</h3>
-          <p>Help establish a Cleveland program that can compete with schools across the area.</p>
-        </article>
-      </div>
-    </section>
-
-    <!-- TEAM PHOTOS -->
-    <section id="team-photos" class="section" aria-labelledby="team-photos-heading">
-      <div class="container">
-        <p class="eyebrow dark">OUR TEAM</p>
-        <h2 id="team-photos-heading">Raider pride in pictures.</h2>
-        <p>Meet the players and catch the moments that bring our club together.</p>
-
-        <div class="team-photo-grid">
-          <figure class="team-photo-card">
-            <img src="images/picture1.jpeg" alt="Pickleball players enjoying a game on the outdoor courts" loading="lazy">
-            <figcaption><h3>On the court</h3><p>Playing and improving together.</p></figcaption>
-          </figure>
-          <figure class="team-photo-card">
-            <img src="images/picture3.jpeg" alt="Two players competing near the pickleball net" loading="lazy">
-            <figcaption><h3>Drills</h3><p>Intentional pratice for all the necessary skills.</p></figcaption>
-          </figure>
-          <figure class="team-photo-card">
-            <img src="images/champions-heads-and-paddle.jpg" class="champions-portrait" style="height:auto!important;max-height:none!important;aspect-ratio:auto!important;object-fit:contain!important;object-position:center top!important" alt="Two pickleball players posing together with a championship paddle" loading="lazy">
-            <figcaption><h3>CHS Open Champions</h3><p>2026: Matt and Shiven</p></figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <section id="schedule" class="section dark-section">
-      <div class="container">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">WHAT'S HAPPENING</p>
-            <h2>Schedule</h2>
-          </div>
-        </div>
-        <div class="events">
-          <div class="event">
-            <div class="date"><strong>TUES</strong><span>3:00-4:30</span></div>
-            <div>
-              <span class="event-tag">MEETING</span>
-              <h3>Club Practice / Meet-Up</h3>
-              <p>Every Tuesday from 3:00-4:30 at Tinsley Park.</p>
-            </div>
-          </div>
-          <div class="event">
-            <div class="date"><strong>TBD</strong><span>DATE</span></div>
-            <div>
-              <span class="event-tag">COMPETITION</span>
-              <h3>District Friendly Matches</h3>
-              <p>TBD</p>
-            </div>
-          </div>
-          <div class="event">
-            <div class="date"><strong>SPRING</strong><span>3/20/27</span></div>
-            <div>
-              <span class="event-tag">COMPETITION</span>
-              <h3>Cleveland Classic Doubles Tournament</h3>
-              <p>Location and details to be announced.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="competition" class="section competition-section">
-      <div class="container">
-        <p class="eyebrow dark">THE GOAL</p>
-        <h2>Bring schools to the court.</h2>
-        <p class="lead">We're working toward organized inter-school pickleball competition in Bradley County and beyond.</p>
-        <div class="rivals">
-          <div class="school"><span>CHS</span><strong>Cleveland</strong><small>RAIDERS</small></div>
-          <div class="vs">VS</div>
-          <div class="school"><span>WVHS</span><strong>Walker Valley</strong><small>MUSTANGS</small></div>
-          <div class="vs">VS</div>
-          <div class="school"><span>BCHS</span><strong>Bradley Central</strong><small>BEARS</small></div>
-        </div>
-        <p class="fine-print">Competition details are subject to school approval, scheduling, and applicable
+</div>
+</div>
+<div class="container cards">
+<article class="card">
+<span class="card-number">01</span>
+<h3>Learn</h3>
+<p>Build the fundamentals, understand strategy, and become a smarter player.</p>
+</article>
+<article class="card">
+<span class="card-number">02</span>
+<h3>Play</h3>
+<p>Get on the court, play with other students, and improve through competition.</p>
+</article>
+<article class="card">
+<span class="card-number">03</span>
+<h3>Compete</h3>
+<p>Help establish a Cleveland program that can compete with schools across the area.</p>
+</article>
+</div>
+</section>
+<!-- TEAM PHOTOS -->
+<section aria-labelledby="team-photos-heading" class="section" id="team-photos">
+<div class="container">
+<p class="eyebrow dark">OUR TEAM</p>
+<h2 id="team-photos-heading">Raider pride in pictures.</h2>
+<p>Meet the players and catch the moments that bring our club together.</p>
+<div class="team-photo-grid">
+<figure class="team-photo-card">
+<img alt="Pickleball players enjoying a game on the outdoor courts" loading="lazy" src="images/picture1.jpeg"/>
+<figcaption><h3>On the court</h3><p>Playing and improving together.</p></figcaption>
+</figure>
+<figure class="team-photo-card">
+<img alt="Two players competing near the pickleball net" loading="lazy" src="images/picture3.jpeg"/>
+<figcaption><h3>Drills</h3><p>Intentional practice to build essential pickleball skills.</p></figcaption>
+</figure>
+<figure class="team-photo-card">
+<img alt="Two pickleball players posing together with a championship paddle" class="champions-portrait" loading="lazy" src="images/champions-heads-and-paddle.jpg"/>
+<figcaption><h3>CHS Open Champions</h3><p>2026: Matt and Shiven</p></figcaption>
+</figure>
+</div>
+</div>
+</section>
+<section class="section dark-section" id="schedule">
+<div class="container">
+<div class="section-heading">
+<div>
+<p class="eyebrow">WHAT'S HAPPENING</p>
+<h2>Schedule</h2>
+</div>
+</div>
+<div class="practice-info">
+<article class="practice-panel">
+<span class="eyebrow">OUR PRACTICE LOCATION</span>
+<h3>Revolve Pickleball</h3>
+<p>481 Kile Ln SW<br/>Cleveland, TN 37311</p>
+<p><a class="text-link" href="https://www.revolvepickleball.com/" rel="noopener" target="_blank">Visit Revolve’s website ↗</a>  ·  <a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=481+Kile+Ln+SW+Cleveland+TN+37311" rel="noopener" target="_blank">Get directions ↗</a></p>
+<p class="practice-rate">$99 per semester</p>
+<p>Special Revolve rate for CHS Pickleball Club members.</p>
+<a class="button primary" href="https://forms.gle/aU8xMSts4EP39mT39" rel="noopener" target="_blank">Register at Revolve →</a>
+</article>
+<article class="practice-panel">
+<span class="eyebrow">WEEKLY PRACTICE</span>
+<h3>Tuesdays &amp; Thursdays</h3>
+<p><strong>3:00–4:30 PM</strong> both days</p>
+<p class="practice-day">Tuesday · Drills &amp; Open Play</p>
+<p class="practice-day">Thursday · Drills &amp; Ladder League</p>
+</article>
+</div>
+<div class="events">
+<div class="event">
+<div class="date"><strong>TBD</strong><span>DATE</span></div>
+<div>
+<span class="event-tag">COMPETITION</span>
+<h3>District Friendly Matches</h3>
+<p>TBD</p>
+</div>
+</div>
+<div class="event">
+<div class="date"><strong>MAR 20</strong><span>2027</span></div>
+<div>
+<span class="event-tag">COMPETITION</span>
+<h3>Spring Pickleball Tournament</h3>
+<p>Saturday, March 20, 2027 · Revolve Pickleball</p>
+<p>Official tournament name and registration details to be announced.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="section competition-section" id="competition">
+<div class="container">
+<p class="eyebrow dark">THE GOAL</p>
+<h2>Bring schools to the court.</h2>
+<p class="lead">We're working toward organized inter-school pickleball competition in Bradley County and beyond.</p>
+<div class="rivals">
+<div class="school"><span>CHS</span><strong>Cleveland</strong><small>RAIDERS</small></div>
+<div class="vs">VS</div>
+<div class="school"><span>WVHS</span><strong>Walker Valley</strong><small>MUSTANGS</small></div>
+<div class="vs">VS</div>
+<div class="school"><span>BCHS</span><strong>Bradley Central</strong><small>BEARS</small></div>
+</div>
+<p class="fine-print">Competition details are subject to school approval, scheduling, and applicable
           athletic/activity rules.</p>
-      </div>
-    </section>
-
-    <section id="join" class="join-section">
-      <div class="container join-grid">
-        <div>
-          <p class="eyebrow">READY TO PLAY?</p>
-          <h2>Get involved.</h2>
-          <p>Whether you're brand new to pickleball or already play competitively, start by filling out the interest form.</p>
-        </div>
-        <div class="join-box">
-          <h3>Student Interest Form</h3>
-          <a class="button primary full" href="https://forms.gle/dFQhhtdQfwLwSMa78" target="_blank" rel="noopener">Join the Club →</a>
-        </div>
-      </div>
-    </section>
-
-    <section id="sponsors" class="section sponsor-section">
-      <div class="container">
-        <div class="section-heading centered-heading">
-          <div>
-            <p class="eyebrow dark">SPONSORS</p>
-            <h2>Support the club.</h2>
-          </div>
-        </div>
-        <div class="sponsor-tier-grid">
-          <article class="sponsor-tier">
-            <span class="tier-label">TITLE SPONSOR</span>
-            <h3>$1,000+</h3>
-            <p>Includes all Platinum benefits, plus top billing on the official club banner, maximum logo placement across all gear, and dedicated social media spotlight features.</p>
-          </article>
-          <article class="sponsor-tier">
-            <span class="tier-label">PLATINUM</span>
-            <h3>$500-$999</h3>
-            <p>Includes all Gold benefits, plus large logo placement on official team shirts and merchandise, and a featured sponsor highlight.</p>
-          </article>
-          <article class="sponsor-tier">
-            <span class="tier-label">GOLD</span>
-            <h3>$250-$499</h3>
-            <p>Includes all Community benefits, plus small logo placement on official team shirts and merchandise, website recognition, and match-day support displays.</p>
-          </article>
-          <article class="sponsor-tier">
-            <span class="tier-label">COMMUNITY</span>
-            <h3>$100-$249</h3>
-            <p>Recognition in the club sponsor section and one social media post.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section sponsor-showcase">
-      <div class="container">
-        <div class="sponsor-header">
-          <p class="eyebrow dark">OUR SUPPORTERS</p>
-          <h2>Sponsors</h2>
-        </div>
-        <div class="sponsor-grid">
-          <div class="sponsor-box">Could be your company...</div>
-          <div class="sponsor-box">Could be your company...</div>
-          <div class="sponsor-box">Could be your company...</div>
-          <div class="sponsor-box">Could be your company...</div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section faq">
-      <div class="container">
-        <p class="eyebrow dark">QUESTIONS</p>
-        <h2>Good to know.</h2>
-        <div class="faq-grid">
-          <details>
-            <summary>Who can join?</summary>
-            <p>All students of Cleveland High School and local homeschool students.</p>
-          </details>
-          <details>
-            <summary>Do I need my own paddle?</summary>
-            <p>Yes, bring a paddle, water, and appropriate court shoes.</p>
-          </details>
-          <details>
-            <summary>Is this a varsity sport?</summary>
-            <p>This program is currently only a club, but help us make it a varsity sport!</p>
-          </details>
-          <details>
-            <summary>How much does it cost?</summary>
-            <p>It is free to join the club, however you do have the option to buy apparel.</p>
-          </details>
-        </div>
-      </div>
-    </section>
-
-    <section id="contact" class="section">
-      <div class="container split">
-        <div>
-          <p class="eyebrow dark">GET IN TOUCH</p>
-          <h2>Contact Us</h2>
-        </div>
-        <div class="section-copy">
-          <p>Have questions about the club, sponsorship opportunities, or upcoming events? Reach out to us anytime!</p>
-          <p>
-            <strong>Email:</strong>
-            <a href="mailto:egallaher@clevelandschools.org">egallaher@clevelandschools.org</a>
-          </p>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="container footer-inner">
-      <div>
-        <strong>CLEVELAND HIGH SCHOOL PICKLEBALL</strong>
-        <p>Play. Compete. Represent.</p>
-      </div>
-      <div class="footer-links">
-        <a href="#join">Join</a>
-        <a href="#schedule">Schedule</a>
-        <a href="#team-photos">Team Photos</a>
-        <a href="#about">About</a>
-      </div>
-    </div>
-    <div class="container copyright">© 2026 Cleveland High School Pickleball Club • Cleveland, Tennessee</div>
-  </footer>
-
-  <script>
+</div>
+</section>
+<section aria-labelledby="leadership-heading" class="section" id="leadership">
+<div class="container">
+<p class="eyebrow dark">STUDENT LEADERSHIP</p>
+<h2 id="leadership-heading">Meet our club leaders.</h2>
+<div class="leadership-grid">
+<article class="leadership-card">
+<span class="role-label">Team Captain</span>
+<h3>Jude Greer</h3>
+<p>Leads the team on and off the court and encourages teamwork and sportsmanship.</p>
+</article>
+<article class="leadership-card">
+<span class="role-label">Competition and Operations Manager</span>
+<h3>Jack Condo</h3>
+<p>Helps coordinate competitions, equipment and club operations.</p>
+</article>
+<article class="leadership-card">
+<span class="role-label">Social Media Manager</span>
+<h3>Aaron Pusch</h3>
+<p>Shares club news, highlights and updates with the community.</p>
+</article>
+</div>
+</div>
+</section>
+<section class="join-section" id="join">
+<div class="container join-grid">
+<div>
+<p class="eyebrow">READY TO PLAY?</p>
+<h2>Get involved.</h2>
+<p>Whether you're brand new to pickleball or already play competitively, we welcome students of all skill levels.</p>
+<p>We practice Tuesdays and Thursdays at Revolve in Cleveland, TN. Club members pay $99 per semester to play at Revolve.</p>
+</div>
+<div class="join-box">
+<p class="step-label">Step 1 · Revolve registration</p>
+<h3>Register to play at Revolve.</h3>
+<p>Complete this form as your first step toward registering at Revolve for the semester.</p>
+<a class="button primary full" href="https://forms.gle/aU8xMSts4EP39mT39" rel="noopener" target="_blank">Revolve Registration Form →</a>
+<div class="secondary-registration">
+<p class="step-label">New to the club?</p>
+<a href="https://forms.gle/dFQhhtdQfwLwSMa78" rel="noopener" target="_blank">Complete the student interest form →</a>
+</div>
+</div>
+</div>
+</section>
+<section class="section sponsor-section" id="sponsors">
+<div class="container">
+<div class="section-heading centered-heading">
+<div>
+<p class="eyebrow dark">REGIONAL PARTNERSHIPS</p>
+<h2>Grow the game with us.</h2>
+</div>
+</div>
+<div class="partnership-copy">
+<p>Cleveland High School Pickleball is looking to build meaningful partnerships with pickleball-related companies and organizations in Cleveland, the greater Chattanooga area, and the surrounding region.</p>
+<p>We are interested in working with local pickleball facilities, equipment and apparel companies, retailers, and other pickleball-focused businesses that share our vision of growing the sport and creating opportunities for student athletes.</p>
+<p>Whether through equipment support, facility access, training opportunities, or tournament collaboration, we would love to explore a partnership that benefits both our students and the regional pickleball community.</p>
+<a class="button primary" href="mailto:egallaher@clevelandschools.org?subject=CHS%20Pickleball%20Partnership%20Inquiry">Contact Us About a Partnership →</a>
+</div>
+</div>
+</section>
+<section aria-labelledby="partners-heading" class="section sponsor-showcase" id="partners">
+<div class="container">
+<p class="eyebrow dark">OUR PARTNERS</p>
+<h2 id="partners-heading">Growing pickleball together.</h2>
+<div class="partner-grid">
+<article class="partner-card">
+<div class="partner-art">
+<img alt="Revolve Pickleball logo" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false" src="images/Revolve-logo.png"/>
+<span class="partner-logo-fallback" hidden="">Revolve Pickleball</span>
+</div>
+<div class="partner-body">
+<span class="role-label">Facility partner</span>
+<h3>Revolve Pickleball</h3>
+<p>Our home for weekly club practices and the spring tournament in Cleveland, Tennessee.</p>
+<a href="https://www.revolvepickleball.com/" rel="noopener" target="_blank">Visit Revolve ↗</a>
+</div>
+</article>
+<article class="partner-card">
+<div class="partner-art cpa-art">
+<img alt="Cleveland Pickleball Association logo" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false" src="images/CPA-logo.png"/>
+<span class="partner-logo-fallback" hidden="">Cleveland Pickleball Association</span>
+</div>
+<div class="partner-body">
+<span class="role-label">Community partner</span>
+<h3>Cleveland Pickleball Association</h3>
+<p>A local association dedicated to building community and growing the game of pickleball in Cleveland.</p>
+</div>
+</article>
+</div>
+</div>
+</section>
+<section class="section faq">
+<div class="container">
+<p class="eyebrow dark">QUESTIONS</p>
+<h2>Good to know.</h2>
+<div class="faq-grid">
+<details>
+<summary>Who can join?</summary>
+<p>All students of Cleveland High School and local homeschool students.</p>
+</details>
+<details>
+<summary>Do I need my own paddle?</summary>
+<p>Yes, bring a paddle, water, and appropriate court shoes.</p>
+</details>
+<details>
+<summary>Is this a varsity sport?</summary>
+<p>This program is currently only a club, but help us make it a varsity sport!</p>
+</details>
+<details>
+<summary>How much does it cost?</summary>
+<p>There is no separate club membership fee. Club members pay $99 per semester to play at Revolve. Club apparel is an optional additional purchase.</p>
+</details>
+<details>
+<summary>When and where do we practice?</summary>
+<p>We meet Tuesdays and Thursdays from 3:00–4:30 PM at Revolve Pickleball, 481 Kile Ln SW, Cleveland, TN 37311. Tuesdays are drills and open play; Thursdays are drills and ladder league.</p>
+</details>
+<details>
+<summary>How do I register at Revolve?</summary>
+<p>Start by completing the <a href="https://forms.gle/aU8xMSts4EP39mT39" rel="noopener" style="text-decoration:underline" target="_blank">Revolve registration form</a>.</p>
+</details>
+<details>
+<summary>Can beginners join?</summary>
+<p>Absolutely! Students of all skill levels are welcome, including those who have never played pickleball before.</p>
+</details>
+</div>
+</div>
+</section>
+<section class="section" id="contact">
+<div class="container split">
+<div>
+<p class="eyebrow dark">GET IN TOUCH</p>
+<h2>Contact Us</h2>
+</div>
+<div class="section-copy">
+<p>Have questions about the club, regional pickleball partnerships, or upcoming events? Reach out to us anytime!</p>
+<p>
+<strong>Email:</strong>
+<a href="mailto:egallaher@clevelandschools.org">egallaher@clevelandschools.org</a>
+</p>
+</div>
+</div>
+</section>
+</main>
+<footer class="footer">
+<div class="container footer-inner">
+<div>
+<strong>CLEVELAND HIGH SCHOOL PICKLEBALL</strong>
+<p>Play. Compete. Represent.</p>
+</div>
+<div class="footer-links">
+<a href="#join">Join</a>
+<a href="#schedule">Schedule</a>
+<a href="#team-photos">Team Photos</a>
+<a href="#leadership">Leadership</a>
+<a href="#partners">Partners</a>
+<a href="#about">About</a>
+<a href="#competition">Competition</a>
+<a href="https://www.instagram.com/chs_pickleball_club/" rel="noopener" target="_blank">Instagram</a>
+</div>
+</div>
+<div class="container copyright">© 2026 Cleveland High School Pickleball Club • Cleveland, Tennessee</div>
+</footer>
+<script>
     const toggle = document.querySelector('.menu-toggle');
     const links = document.querySelector('.nav-links');
 
