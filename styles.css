@@ -937,3 +937,20 @@ details p {
 #leadership .leadership-body { padding:25px 24px 28px; flex:1; }
 @media(min-width:761px) { #leadership .role-label { min-height:2.8em; } }
 @media(max-width:760px) { #leadership .leadership-card { max-width:450px; width:100%; margin-inline:auto; } }
+
+
+/* Cleveland Classic — featured spring fundraiser. */
+.classic-feature { display:grid; grid-template-columns:minmax(0,1.15fr) minmax(0,1fr); align-items:center; gap:clamp(20px,3vw,36px); margin-top:28px; padding:clamp(16px,2.5vw,28px); border:1px solid rgba(255,255,255,.23); border-top:4px solid var(--accent); border-radius:12px; background:rgba(255,255,255,.06); }
+.classic-poster { display:block; min-width:0; border-radius:8px; overflow:hidden; line-height:0; }
+.classic-poster img { display:block; width:100%; max-width:600px; height:auto; margin-inline:auto; object-fit:contain; }
+.classic-poster:focus-visible { outline:3px solid white; outline-offset:4px; }
+.classic-details { min-width:0; }
+.classic-details h3 { font-size:clamp(26px,3.1vw,38px); line-height:1.12; margin:7px 0 12px; color:#fff; }
+.classic-details p { margin:7px 0; color:#dce9f5; }
+.classic-details .classic-date { color:#fff; font-weight:800; }
+.classic-fees { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; margin:16px 0; }
+.classic-fees > div { padding:10px 12px; border:1px solid rgba(255,255,255,.2); border-radius:8px; }
+.classic-fees strong { display:block; font-size:25px; color:#fff; line-height:1.2; }
+.classic-fees span { font-size:13px; color:#dce9f5; }
+.classic-details .classic-registration { margin-top:15px; font-weight:700; color:#fff; }
+@media(max-width:800px) { .classic-feature { grid-template-columns:1fr; } }
