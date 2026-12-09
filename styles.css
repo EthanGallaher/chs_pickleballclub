@@ -927,3 +927,13 @@ details p {
 
 /* Keep the message ticker within narrow mobile viewports. */
 @media(max-width:650px){ .ticker { flex-wrap:wrap; gap:8px 14px; text-align:center; } .ticker > div:nth-child(even) { display:none; } }
+
+/* Leadership portraits — same dimensions for each student leader. */
+#leadership .leadership-card { padding:0; display:flex; flex-direction:column; }
+#leadership .leadership-portrait { display:block; width:100%; aspect-ratio:3/4; height:auto; object-fit:cover; object-position:center top; background:#eaf2f9; border-bottom:1px solid #dbe6f1; }
+#leadership .leadership-placeholder { display:flex; flex-direction:column; justify-content:center; align-items:center; gap:16px; color:#536b83; background:linear-gradient(145deg,#eff5fa,#dce7f0); }
+#leadership .leadership-placeholder svg { width:80px; height:80px; }
+#leadership .leadership-placeholder span { font-size:13px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; }
+#leadership .leadership-body { padding:25px 24px 28px; flex:1; }
+@media(min-width:761px) { #leadership .role-label { min-height:2.8em; } }
+@media(max-width:760px) { #leadership .leadership-card { max-width:450px; width:100%; margin-inline:auto; } }
