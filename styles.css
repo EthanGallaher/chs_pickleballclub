@@ -939,18 +939,25 @@ details p {
 @media(max-width:760px) { #leadership .leadership-card { max-width:450px; width:100%; margin-inline:auto; } }
 
 
-/* Cleveland Classic — featured spring fundraiser. */
-.classic-feature { display:grid; grid-template-columns:minmax(0,1.15fr) minmax(0,1fr); align-items:center; gap:clamp(20px,3vw,36px); margin-top:28px; padding:clamp(16px,2.5vw,28px); border:1px solid rgba(255,255,255,.23); border-top:4px solid var(--accent); border-radius:12px; background:rgba(255,255,255,.06); }
-.classic-poster { display:block; min-width:0; border-radius:8px; overflow:hidden; line-height:0; }
-.classic-poster img { display:block; width:100%; max-width:600px; height:auto; margin-inline:auto; object-fit:contain; }
-.classic-poster:focus-visible { outline:3px solid white; outline-offset:4px; }
-.classic-details { min-width:0; }
-.classic-details h3 { font-size:clamp(26px,3.1vw,38px); line-height:1.12; margin:7px 0 12px; color:#fff; }
-.classic-details p { margin:7px 0; color:#dce9f5; }
-.classic-details .classic-date { color:#fff; font-weight:800; }
-.classic-fees { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; margin:16px 0; }
-.classic-fees > div { padding:10px 12px; border:1px solid rgba(255,255,255,.2); border-radius:8px; }
-.classic-fees strong { display:block; font-size:25px; color:#fff; line-height:1.2; }
-.classic-fees span { font-size:13px; color:#dce9f5; }
-.classic-details .classic-registration { margin-top:15px; font-weight:700; color:#fff; }
-@media(max-width:800px) { .classic-feature { grid-template-columns:1fr; } }
+
+/* Cleveland Classic: responsive featured tournament */
+#schedule #cleveland-classic { box-sizing:border-box; display:grid; grid-template-columns:minmax(0,1.12fr) minmax(0,1fr); align-items:center; gap:clamp(24px,3.2vw,46px); padding:clamp(20px,3vw,36px); margin:0 0 34px; border:1px solid #42617e; border-top:4px solid #e1343b; border-radius:16px; background:#10253c; box-shadow:0 12px 32px rgba(0,0,0,.15); color:#fff; }
+#cleveland-classic .classic-visual { min-width:0; margin:0; }
+#cleveland-classic .classic-poster { display:block; overflow:hidden; border-radius:8px; box-shadow:0 5px 20px rgba(0,0,0,.23); }
+#cleveland-classic .classic-poster img { display:block; width:100%; height:auto; max-width:100%; object-fit:contain; }
+#cleveland-classic .classic-poster:focus-visible { outline:3px solid white; outline-offset:4px; }
+#cleveland-classic .classic-details { min-width:0; }
+#cleveland-classic .classic-kicker { display:block; color:#a9c9ed; font-size:11px; font-weight:800; letter-spacing:.13em; line-height:1.4; text-transform:uppercase; margin:0 0 8px; }
+#cleveland-classic h3 { color:#fff; font-family:Inter,Arial,sans-serif; font-size:clamp(27px,3.15vw,42px); letter-spacing:-.045em; font-weight:800; line-height:1.05; margin:0 0 13px; }
+#cleveland-classic .classic-date { color:#fff; font-size:16px; line-height:1.5; font-weight:700; margin:0 0 3px; }
+#cleveland-classic .classic-venue { color:#c2d5e8; font-size:14px; line-height:1.5; margin:0; }
+#cleveland-classic .classic-description { color:#e3edf6; font-size:15px; line-height:1.55; margin:16px 0; }
+#cleveland-classic .classic-fees { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; margin:0 0 14px; }
+#cleveland-classic .classic-fees > div { display:flex; flex-direction:column; gap:3px; padding:11px 13px; border:1px solid #3b5874; border-radius:8px; background:#1c3650; }
+#cleveland-classic .classic-fees strong { display:block; color:#fff; font-size:27px; font-weight:800; line-height:1.1; letter-spacing:-.03em; }
+#cleveland-classic .classic-fees span { color:#d5e5f3; font-size:12px; font-weight:600; line-height:1.4; }
+#cleveland-classic .classic-format { color:#c2d5e8; font-size:13px; line-height:1.5; margin:0; }
+#cleveland-classic .classic-registration { display:flex; align-items:center; gap:8px; color:#fff; font-size:13px; font-weight:700; padding-top:13px; margin:14px 0 0; border-top:1px solid #3b5874; }
+#cleveland-classic .classic-registration::before { content:''; display:block; flex:none; width:7px; height:7px; border-radius:50%; background:#f05b62; }
+@media(max-width:850px) { #schedule #cleveland-classic { grid-template-columns:minmax(0,1fr); gap:22px; } #cleveland-classic .classic-visual { max-width:600px; width:100%; margin-inline:auto; } }
+@media(max-width:480px) { #schedule #cleveland-classic { padding:15px; border-radius:12px; } #cleveland-classic .classic-date { font-size:14px; } #cleveland-classic .classic-fees > div { padding:10px; } }
